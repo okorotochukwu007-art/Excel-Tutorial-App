@@ -2724,7 +2724,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({
                     <div className="aspect-video w-full max-h-[380px] bg-black">
                       <iframe
                         className="w-full h-full"
-                        src={`https://www.youtube-nocookie.com/embed/${previewingVideoId}?rel=0`}
+                        src={`https://www.youtube-nocookie.com/embed/${previewingVideoId}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1`}
                         title="Admin Candidate Video Preview"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                         allowFullScreen

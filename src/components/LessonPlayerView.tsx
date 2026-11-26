@@ -686,7 +686,7 @@ export const LessonPlayerView: React.FC<LessonPlayerViewProps> = ({
                       <div className="aspect-video w-full bg-black">
                         <iframe
                           className="w-full h-full"
-                          src={`https://www.youtube-nocookie.com/embed/${activeRec.videoId}?rel=0`}
+                          src={`https://www.youtube-nocookie.com/embed/${activeRec.videoId}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1`}
                           title={activeRec.title}
                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                           allowFullScreen
@@ -912,7 +912,7 @@ export const LessonPlayerView: React.FC<LessonPlayerViewProps> = ({
                 <div className="aspect-video w-full bg-black">
                   <iframe
                     className="w-full h-full"
-                    src={`https://www.youtube-nocookie.com/embed/${activeYoutubeEmbedId}?rel=0`}
+                    src={`https://www.youtube-nocookie.com/embed/${activeYoutubeEmbedId}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1`}
                     title={currentLesson.title}
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
